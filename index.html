@@ -2,6 +2,10 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
+<script>
+  // Navegador em outro idioma vai para o inglês; com #pt (link do menu) ou outra âncora, fica aqui.
+  if (!location.hash && !/^pt/i.test(navigator.language)) location.replace("en/");
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pedro Mira</title>
 <meta name="description" content="Pedro Mira, cientista de dados: IA generativa, IA em hardware limitado e computação de borda.">
