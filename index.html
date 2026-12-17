@@ -8,56 +8,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap">
-<style>
-  :root { --text: #1a1a1a; --muted: #595959; --link: #2563eb; --line: #e0e0e0; }
-  * { box-sizing: border-box; margin: 0; }
-  html { scroll-behavior: smooth; }
-  body {
-    max-width: 1000px; margin: 0 auto; padding: 24px;
-    font: 16px/1.7 "Space Mono", ui-monospace, Menlo, monospace; color: var(--text); background: #fff;
-  }
-  a { color: var(--link); text-decoration: none; }
-  a:hover, a:focus-visible { text-decoration: underline; }
-  img { display: block; max-width: 100%; }
-
-  nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px 28px; padding-bottom: 16px; border-bottom: 1px solid var(--line); }
-
-  h1 { font-size: 36px; line-height: 1.15; margin-bottom: 20px; }
-  h1::after { content: "|"; font-weight: 400; animation: blink 1s steps(1) infinite; }
-  @keyframes blink { 50% { opacity: 0; } }
-  h2 { font-size: 21px; margin-bottom: 16px; }
-
-  section { padding: 32px 0; scroll-margin-top: 8px; }
-  section + section { border-top: 1px solid var(--line); }
-
-  .bio { display: grid; grid-template-columns: 1fr 260px; gap: 40px; align-items: center; }
-  .bio p { margin-bottom: 14px; }
-  .photo { width: 260px; aspect-ratio: 1; border-radius: 50%; object-fit: cover; }
-
-  .links { display: flex; flex-wrap: wrap; padding: 0; list-style: none; }
-  .links li + li::before { content: "/"; color: var(--muted); margin: 0 10px; }
-  .bio .links { justify-content: center; margin-top: 28px; }
-
-  .muted { color: var(--muted); }
-  .list { display: grid; gap: 14px; padding: 0; list-style: none; color: var(--muted); }
-  .list strong { color: var(--text); }
-
-  article { display: grid; grid-template-columns: 160px 1fr; gap: 28px; margin-top: 36px; font-size: 14.5px; }
-  article h3 { font-size: 17.6px; line-height: 1.35; margin-bottom: 4px; }
-  article .links { margin-bottom: 6px; }
-  .thumb { width: 160px; aspect-ratio: 1; border: 1px solid var(--line); border-radius: 4px; object-fit: cover; }
-
-  @media (max-width: 700px) {
-    nav { justify-content: center; }
-    .bio { grid-template-columns: 1fr; gap: 24px; }
-    .photo { width: 200px; order: -1; justify-self: center; }
-    article { grid-template-columns: 1fr; gap: 14px; }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
-    h1::after { animation: none; }
-  }
-</style>
+<link rel="stylesheet" href="style.css">
+<link rel="alternate" hreflang="pt-BR" href="https://jovempedr0.github.io/">
+<link rel="alternate" hreflang="en" href="https://jovempedr0.github.io/en/">
 </head>
 <body>
 <header>
@@ -66,6 +19,7 @@
     <a href="#experiencia">experiência</a>
     <a href="#projetos">projetos</a>
     <a href="#publicacoes">publicações</a>
+    <a href="en/" lang="en" hreflang="en" aria-label="English version">en</a>
   </nav>
 </header>
 
@@ -94,7 +48,7 @@
       <li><strong>Pesquisa (ENAC – ReSCo Lab, 2025–2026)</strong> Algoritmo genético para roteamento em constelações de satélites LEO, com reconvergência 4x mais rápida que o solver HiGHS. Também levei uma simulação espacial em C++/Python para Docker, rodando 24/7 em um servidor de 40 núcleos.</li>
       <li><strong>Pesquisa (Universität Rostock, remoto, 2024–2025)</strong> Quantização e poda de CNNs em PyTorch para inferência em dispositivos de borda, com benchmarks de custo computacional e precisão.</li>
       <li><strong>Liderança de pesquisa em IA (UFPB, 2024–2026)</strong> Assistente jurídico com LLMs e RAG para redigir documentos, da formulação do problema à implantação para testes internos.</li>
-      <li><strong>Engenharia de Software, P&amp;D (Radix, 2022–2024)</strong> Assistente de NLP em tempo real para centros de operação de energia e detecção de anomalias em hidrelétricas.</li>
+      <li><strong>Cientista de Dados, P&amp;D (Radix, 2022–2024)</strong> Assistente de NLP em tempo real para centros de operação de energia e detecção de anomalias em hidrelétricas.</li>
     </ul>
   </section>
 

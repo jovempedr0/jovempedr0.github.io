@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pedro Mira</title>
+<meta name="description" content="Pedro Mira, data scientist: generative AI, hardware-aware AI and edge computing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" hreflang="pt-BR" href="https://jovempedr0.github.io/">
+<link rel="alternate" hreflang="en" href="https://jovempedr0.github.io/en/">
+</head>
+<body>
+<header>
+  <nav aria-label="Main">
+    <a href="#about">about</a>
+    <a href="#experience">experience</a>
+    <a href="#projects">projects</a>
+    <a href="#publications">publications</a>
+    <a href="../" lang="pt-BR" hreflang="pt-BR" aria-label="Versão em português">pt</a>
+  </nav>
+</header>
+
+<main>
+  <section id="about" class="bio">
+    <div>
+      <h1>Pedro Mira</h1>
+      <p>I am a data scientist at <a href="https://www.deloitte.com/br/pt.html">Deloitte</a>, building an AI agent that calculates reliability indicators for the mining industry and turns them into insights.</p>
+      <p>Before that, I did research at <a href="https://www.enac.fr/">ENAC</a> in Toulouse, on satellite constellation routing and orbital edge computing, and at <a href="https://www.uni-rostock.de/">Universität Rostock</a>, on neural network compression.</p>
+      <p>I am studying Computer Engineering at <a href="https://www.ufpb.br/">UFPB</a> in Brazil and expect to graduate in 2027.</p>
+      <ul class="links">
+        <li><a href="mailto:plvm0220@gmail.com">email</a></li>
+        <li><a href="../cv.pdf">cv</a></li>
+        <li><a href="https://www.linkedin.com/in/pedro-lv-mira/">linkedin</a></li>
+        <li><a href="https://github.com/jovempedr0">github</a></li>
+        <li><a href="http://lattes.cnpq.br/4999743403420237">lattes</a></li>
+      </ul>
+    </div>
+    <img class="photo" src="../img/foto.jpg" alt="Photo of Pedro Mira">
+  </section>
+
+  <section id="experience">
+    <h2>experience</h2>
+    <ul class="list">
+      <li><strong>Data Scientist, Mid-level (Deloitte, 2026–present)</strong> Reliability agent for a large mining company: it calculates performance indicators and turns them into insights.</li>
+      <li><strong>Research Fellow (ENAC – ReSCo Lab, 2025–2026)</strong> Genetic algorithm for routing in LEO satellite constellations, with 4x faster reconvergence than the HiGHS solver. I also moved a C++/Python space simulation to Docker, running 24/7 on a 40-core server.</li>
+      <li><strong>Research Fellow (Universität Rostock, remote, 2024–2025)</strong> Quantization and pruning of CNNs in PyTorch for inference on edge devices, with benchmarks of computational cost and accuracy.</li>
+      <li><strong>Lead AI Researcher (UFPB, 2024–2026)</strong> Legal assistant using LLMs and RAG to draft documents, from problem formulation to deployment for internal testing.</li>
+      <li><strong>Data Scientist, R&amp;D (Radix, 2022–2024)</strong> Real-time NLP assistant for energy operation centers and anomaly detection for hydropower plants.</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>projects</h2>
+    <p class="muted">Semantic search, agents on local models, urban data and computer graphics.</p>
+
+    <article>
+      <svg class="thumb" viewBox="0 0 160 160" aria-hidden="true">
+        <g fill="#cbd5e1"><circle cx="28" cy="34" r="5"/><circle cx="52" cy="22" r="5"/><circle cx="40" cy="54" r="5"/><circle cx="30" cy="122" r="5"/><circle cx="54" cy="134" r="5"/><circle cx="62" cy="112" r="5"/><circle cx="134" cy="126" r="5"/><circle cx="118" cy="138" r="5"/></g>
+        <circle cx="106" cy="62" r="34" fill="#eff6ff" stroke="#2563eb" stroke-dasharray="4 4"/>
+        <g fill="#2563eb"><circle cx="92" cy="46" r="5"/><circle cx="126" cy="54" r="5"/><circle cx="112" cy="82" r="5"/></g>
+        <path d="M100 62h12M106 56v12" stroke="#1a1a1a" stroke-width="2.5"/>
+      </svg>
+      <div>
+        <h3><a href="https://github.com/jovempedr0/faiss_index">FaissDocumentIndex</a></h3>
+        <p class="muted"><em>Python, FAISS, BM25</em>, 2026</p>
+        <ul class="links">
+          <li><a href="https://github.com/jovempedr0/faiss_index">code</a></li>
+          <li><a href="https://jovempedr0.github.io/faiss_index/">documentation</a></li>
+        </ul>
+        <p class="muted">A search library for any type of document. It combines semantic and lexical search, so exact names and numbers are not lost, and works with the OpenAI API or local models.</p>
+      </div>
+    </article>
+
+    <article>
+      <svg class="thumb" viewBox="0 0 160 160" aria-hidden="true">
+        <path d="M80 80 36 40M80 80l46-38M80 80l48 42M80 80l-42 46M36 40l90 2M128 122l-90 4" stroke="#94a3b8" stroke-width="2"/>
+        <circle cx="80" cy="80" r="17" fill="#2563eb"/>
+        <g fill="#eff6ff" stroke="#2563eb" stroke-width="2"><circle cx="36" cy="40" r="11"/><circle cx="126" cy="42" r="11"/><circle cx="128" cy="122" r="11"/><circle cx="38" cy="126" r="11"/></g>
+      </svg>
+      <div>
+        <h3><a href="https://github.com/jovempedr0/GraphRAG-MAL">Anime &amp; Manga GraphRAG</a></h3>
+        <p class="muted"><em>Python, Neo4j, local LLMs, FastAPI</em>, 2026</p>
+        <ul class="links">
+          <li><a href="https://github.com/jovempedr0/GraphRAG-MAL">code</a></li>
+        </ul>
+        <p class="muted">An agent that recommends anime and manga by querying a knowledge graph built from MyAnimeList data. Every query the model writes is validated before it runs, and errors go back to the model to fix.</p>
+      </div>
+    </article>
+
+    <article>
+      <img class="thumb" src="../img/transit.png" alt="Map of Toulouse in 1 km cells, colored by level of access to public transport">
+      <div>
+        <h3><a href="https://github.com/jovempedr0/transit-accessibility">Walking access to public transport</a></h3>
+        <p class="muted"><em>Python, GTFS, OpenStreetMap</em>, 2026</p>
+        <ul class="links">
+          <li><a href="https://github.com/jovempedr0/transit-accessibility">code</a></li>
+          <li><a href="https://github.com/jovempedr0/transit-accessibility/blob/HEAD/docs/accessibility_report.md">report</a></li>
+        </ul>
+        <p class="muted">A comparison of Toulouse, Brno and Ostrava using open data. Toulouse has the highest coverage (91.5% of the population) but the least equal distribution of service.</p>
+      </div>
+    </article>
+
+    <article>
+      <img class="thumb" src="../img/louvre.jpg" alt="3D aerial view of the Louvre courtyard, with the pyramid at the center">
+      <div>
+        <h3><a href="https://github.com/jovempedr0/louvre-3d">Louvre 3D</a></h3>
+        <p class="muted"><em>C++, OpenGL</em>, 2026</p>
+        <ul class="links">
+          <li><a href="https://github.com/jovempedr0/louvre-3d">code</a></li>
+        </ul>
+        <p class="muted">An interactive walk through the museum, with a guided tour, a day and night cycle and real-time shadows. Final project for a Computer Graphics course, built as a group on top of a <a href="https://sketchfab.com/3d-models/the-louvre-ba3832a7b1d64c94bffd0692ca63b5a2">model by PeeJaa</a>.</p>
+      </div>
+    </article>
+  </section>
+
+  <section id="publications">
+    <h2>publications</h2>
+    <ul class="list">
+      <li><a href="https://doi.org/10.1109/ICUAS57906.2023.10155890">Heterogeneous Multi-Robot Systems Approach for Warehouse Inventory Management</a><br>
+        Augusto Sales, <strong>Pedro Mira</strong>, Ana Maria Nascimento, Alexandre Brandão, Martin Saska, Tiago Nascimento. <em>ICUAS</em>, 2023</li>
+      <li><a href="https://doi.org/10.1109/LARS/SBR/WRE59448.2023.10333019">Vision-based K-Nearest Neighbor Approach for Multiple Search and Landing with Energy Constraints</a><br>
+        Augusto Sales, <strong>Pedro Mira</strong>, Jorge Filho, Wagner Garcia, Ana Maria Nascimento, Thulio Amorim, Tiago Nascimento. <em>LARS/SBR/WRE</em>, 2023</li>
+    </ul>
+  </section>
+</main>
+</body>
+</html>
